@@ -84,8 +84,10 @@ Or: `make serve` · build: `make build` · validate data: `make validate`
 
 ## Status
 
-**v1.3.0** — Current release. A teaching portfolio of six classroom
-modules charts checked-in FRED, SEC EDGAR, IMF, and World Bank snapshots.
+**v1.4.0** — Current release. An Impact Calendar Calculator on
+Explore and tools, and a Wave 1 refresh of the site navigation and
+homepage. v1.3.0 added a teaching portfolio of six classroom modules
+charting checked-in FRED, SEC EDGAR, IMF, and World Bank snapshots.
 v1.2.0 added educator examples and a curated set of free live-data servers
 beside the read-only MCP server. v1.1.0 added Talk to the library and the
 Explore and tools page. v1.0.0 is the public educational hub: Top 10 GDP +

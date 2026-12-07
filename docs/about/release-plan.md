@@ -2,7 +2,7 @@
 title: Release plan
 description: Semver roadmap for FinancialLibrary content milestones
 status: published
-last_reviewed: "2026-10-30"
+last_reviewed: "2026-12-07"
 ---
 
 # Release plan
@@ -29,7 +29,8 @@ semantic versioning. Force-push is forbidden on `main` and on published tags.
 | **v1.0.0** | Public release hygiene: README/contribution clarity; datasets catalog reviewed and skipped | Shipped |
 | **v1.1.0** | Read-only MCP server, Talk to the library, Explore and tools | Shipped |
 | **v1.2.0** | Educator examples and composed free live-data MCP servers | Shipped |
-| **v1.3.0** | Teaching portfolio: six classroom modules from official snapshots | This release |
+| **v1.3.0** | Teaching portfolio: six classroom modules from official snapshots | Shipped |
+| **v1.4.0** | Impact Calendar Calculator; site navigation and homepage (Wave 1 UX foundation) | This release |
 
 ## What each content release already shipped
 
@@ -42,6 +43,7 @@ semantic versioning. Force-push is forbidden on `main` and on published tags.
 - **v1.0.0** — External public-release polish; toddrjones/datasets reviewed and **not** integrated
 - **v1.1.0** — Read-only MCP server; Talk to the library; Explore and tools
 - **v1.2.0** — Educator examples; composed free live-data MCP servers
+- **v1.3.0** — Teaching portfolio: six classroom modules from official snapshots
 
 ## Datasets decision
 
@@ -62,7 +64,9 @@ note `docs/dataset-usefulness.md` (agent store), not a site page.
 
 ## Current focus
 
-**v1.3.0** is the latest release: a teaching portfolio of six classroom
-modules drawn from checked-in official snapshots, on the v1.2.0 educator
-examples, the v1.1.0 read-only MCP server and tools page, and the v1.0.0
-public hub. Further country deepening remains optional follow-on work.
+**v1.4.0** is the latest release: an Impact Calendar Calculator on
+Explore and tools and a Wave 1 refresh of the site navigation and
+homepage, on the v1.3.0 teaching portfolio, the v1.2.0 educator
+examples, the v1.1.0 read-only MCP server and tools page, and the
+v1.0.0 public hub. Further country deepening remains optional
+follow-on work.
