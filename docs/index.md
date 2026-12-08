@@ -31,6 +31,7 @@ See [Audience](about/audience.md) and
 Pick the row that sounds like you. Every path below is free, needs no
 account, and starts from pages written for first-time readers.
 
+<!-- markdownlint-disable MD030 -->
 <div class="grid cards" markdown>
 
 -   :material-compass-outline:{ .lg .middle } **First visit?**
@@ -101,6 +102,7 @@ account, and starts from pages written for first-time readers.
     site in plain language.
 
 </div>
+<!-- markdownlint-enable MD030 -->
 
 ## Country map
 
