@@ -4,9 +4,9 @@
 
 | Version | Supported |
 | --- | --- |
-| `1.3.x` (latest release) | Yes |
-| `1.2.x` | Security fixes only |
-| `< 1.2.0` | No |
+| `1.4.x` (latest release) | Yes |
+| `1.3.x` | Security fixes only |
+| `< 1.3.0` | No |
 
 ## Reporting a vulnerability
 
