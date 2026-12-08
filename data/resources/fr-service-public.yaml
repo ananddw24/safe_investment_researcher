@@ -1,5 +1,6 @@
 id: fr-service-public
 title: service-public.fr
+use_for: "Open service-public.fr to read official French government explanations of public schemes and procedures."
 url: https://www.service-public.fr/
 country: fr
 language: fr

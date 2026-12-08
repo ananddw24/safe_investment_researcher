@@ -1,5 +1,6 @@
 id: gl-worldbank-findex
 title: World Bank — Global Findex
+use_for: "Open the World Bank Global Findex site for the survey of how adults use accounts, savings, and payments. It is not a product offer."
 url: https://www.worldbank.org/en/publication/globalfindex
 country: global
 language: en

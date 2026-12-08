@@ -1,5 +1,6 @@
 id: in-npci-upi
 title: NPCI — UPI product overview
+use_for: "Open the NPCI page to read how UPI is described by the payments organisation. It is not a recommendation to use a particular app."
 url: https://www.npci.org.in/what-we-do/upi/product-overview
 country: in
 language: en

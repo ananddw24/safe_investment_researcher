@@ -128,6 +128,7 @@ Closest working paths: the
 
 - [Guides index](index.md)
 - [Using this library](../about/using-this-library.md)
+- [Find a source](../resources/access.md)
 - [Resource catalog](../resources/catalog.md)
 - [Community training](../training/index.md)
 - MCP server README:

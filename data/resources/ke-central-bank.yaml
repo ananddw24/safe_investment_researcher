@@ -1,5 +1,6 @@
 id: ke-central-bank
 title: Central Bank of Kenya
+use_for: "Open the Central Bank of Kenya home site for the central bank's own pages."
 url: https://www.centralbank.go.ke/
 country: ke
 language: en

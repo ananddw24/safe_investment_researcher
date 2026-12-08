@@ -2,7 +2,7 @@
 title: Release plan
 description: Semver roadmap for FinancialLibrary content milestones
 status: published
-last_reviewed: "2026-10-30"
+last_reviewed: "2026-12-07"
 ---
 
 # Release plan
@@ -62,7 +62,13 @@ note `docs/dataset-usefulness.md` (agent store), not a site page.
 
 ## Current focus
 
-**v1.3.0** is the latest release: a teaching portfolio of six classroom
-modules drawn from checked-in official snapshots, on the v1.2.0 educator
-examples, the v1.1.0 read-only MCP server and tools page, and the v1.0.0
-public hub. Further country deepening remains optional follow-on work.
+**v1.3.0** is the latest tagged release: a teaching portfolio of six
+classroom modules drawn from checked-in official snapshots. Further
+country deepening remains optional follow-on work.
+
+The active quality pass is about the records themselves. Every curated
+link now carries a `use_for` sentence (what to open the official page to
+read). [Find a source](../resources/access.md) presents those sentences
+by question and by country, and lists collection gaps. `make validate`
+rejects a mismatched filename, a duplicate URL, and recommendation
+language. See [How links are collected](../resources/collection.md).

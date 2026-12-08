@@ -1,5 +1,6 @@
 id: cn-pboc
 title: People’s Bank of China
+use_for: "Open the People's Bank of China site for the central bank's own pages and publications."
 url: https://www.pbc.gov.cn/
 country: cn
 language: zh

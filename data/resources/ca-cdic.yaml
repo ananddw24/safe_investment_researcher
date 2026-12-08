@@ -1,5 +1,6 @@
 id: ca-cdic
 title: Canada Deposit Insurance Corporation
+use_for: "Open the Canada Deposit Insurance Corporation site to read deposit insurance in the insurer's own words."
 url: https://www.cdic.ca/
 country: ca
 language: en

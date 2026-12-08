@@ -1,5 +1,6 @@
 id: cn-nfra
 title: National Financial Regulatory Administration (China)
+use_for: "Open the National Financial Regulatory Administration site to read China's financial regulator in its own words."
 url: https://www.nfra.gov.cn/
 country: cn
 language: zh

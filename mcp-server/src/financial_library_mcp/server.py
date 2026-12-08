@@ -30,6 +30,9 @@ Rules for using these tools:
 - CITE THE SOURCE. Whenever a record informs an answer, cite the
   record's title and its source_url so the reader can verify it at the
   official source.
+- USE use_for AS ACCESS GUIDANCE. A resource's use_for sentence says
+  what to open the official page to read. It is not a recommendation
+  and it does not contain rates or coverage limits.
 - MIND FRESHNESS. Each record carries last_checked and a freshness
   bucket (fresh <= 90 days, aging 91-180, stale > 180). Prefer fresh
   records; flag aging or stale ones when you rely on them.
@@ -64,7 +67,8 @@ def search_records(
 ) -> dict:
     """Search FinancialLibrary records by free text, with optional filters.
 
-    Matches against titles, topics, audiences, categories, and notes.
+    Matches against titles, topics, audiences, categories, use_for
+    sentences, and notes.
     `kind` is "resource" (official literacy resources) or "vehicle"
     (savings/investment vehicle explainers). Returns record summaries —
     use get_record for full details. Cite each record's source_url in
@@ -78,9 +82,11 @@ def search_records(
 def get_record(record_id: str) -> dict:
     """Get one full record by its id (e.g. "us-cfpb", "in-ppf").
 
-    Returns every curated field, including source_url, last_checked and
-    freshness, plus vehicle notes (suitability, risk, literacy angle)
-    where present. Cite source_url when using the record.
+    Returns every curated field, including source_url, use_for (what to
+    open the official page to read), last_checked and freshness, plus
+    vehicle notes (suitability, risk, literacy angle) where present.
+    Cite source_url when using the record. use_for is access guidance,
+    not a recommendation.
     """
     record = get_library().get(record_id)
     if record is None:

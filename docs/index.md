@@ -70,10 +70,12 @@ account, and starts from pages written for first-time readers.
 
     ---
 
-    The [Resource catalog](resources/catalog.md) lists every curated
-    regulator and government link by country.
-    [Explore & tools](resources/tools.md) filters the same records and
-    adds a savings calculator and a deposit-insurance source lookup.
+    [Find a source](resources/access.md) lists every curated regulator
+    and government link by question and by country, with a sentence on
+    what to open it for. The [resource catalog](resources/catalog.md) is
+    the same records in compact tables.
+    [Explore & tools](resources/tools.md) filters them and adds a savings
+    calculator and a deposit-insurance source lookup.
 
 -   :material-chart-line:{ .lg .middle } **Checking an official figure?**
 
@@ -135,9 +137,10 @@ fraud literacy. **Short** pages are orientation sketches.
 
 - **15 countries, 94 vehicle pages** — the savings and investment *types*
   households actually meet, each tied to its official regulator.
-- **81 curated official resources** in the
-  [resource catalog](resources/catalog.md), each showing the date it was
-  last checked.
+- **81 curated official resources**, each with a sentence on what to
+  open the official page for. Start at [Find a source](resources/access.md)
+  or the [resource catalog](resources/catalog.md). Both show the date the
+  link was last checked.
 - **3 literacy guides** (emergency savings, inflation, spotting
   unregulated schemes), **3 community training sessions**, and
   **6 teaching modules** built from official data snapshots.

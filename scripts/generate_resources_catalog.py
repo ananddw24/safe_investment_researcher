@@ -19,6 +19,18 @@ OUT = ROOT / "docs" / "resources" / "catalog.md"
 SKIP_NAMES = {"_index.yaml", "_template.yaml"}
 SKIP_PARTS = {"examples"}
 
+SOURCE_LABELS: dict[str, str] = {
+    "central-bank": "Central bank",
+    "securities-regulator": "Securities regulator",
+    "treasury": "Treasury",
+    "ministry": "Ministry",
+    "government-portal": "Government portal",
+    "ngo": "NGO",
+    "multilateral": "Multilateral",
+    "university": "University",
+    "other-public": "Other public body",
+}
+
 COUNTRY_LABELS: dict[str, str] = {
     "br": "Brazil",
     "ca": "Canada",
@@ -55,8 +67,13 @@ This page is **generated** from the YAML records under `data/resources/`.
 Do not edit it by hand — run `make catalog` or `python3 scripts/generate_resources_catalog.py`
 after changing resource files.
 
-Each link was checked on the date shown. Rules and URLs change; prefer the
+Each link was checked on the date shown. The **What to open it for**
+column is the record's `use_for` sentence: which official page to open,
+not a rate or a product suggestion. Rules and URLs change; prefer the
 official site if something looks outdated.
+
+To browse by question, or to see which source roles are still missing,
+use [Find a source](access.md).
 
 ## Summary
 
@@ -94,18 +111,23 @@ def country_heading(code: str) -> str:
     return f'<h2 id="{code}">{label} (`{code}`)</h2>\n'
 
 
+def source_label(code: str) -> str:
+    return SOURCE_LABELS.get(code, code.replace("-", " ").title() if code else "—")
+
+
 def render_table(rows: list[dict]) -> str:
     lines = [
-        "| Title | Type | Topics | Checked |",
-        "| --- | --- | --- | --- |",
+        "| Title | Type | What to open it for | Topics | Checked |",
+        "| --- | --- | --- | --- | --- |",
     ]
     for row in rows:
         title = f"[{escape_cell(row['title'])}]({row['url']})"
         topics = ", ".join(row.get("topics") or [])
         checked = row.get("last_checked") or "—"
+        use_for = escape_cell(row.get("use_for") or "—")
         lines.append(
-            f"| {title} | {escape_cell(row.get('source_type') or '—')} "
-            f"| {escape_cell(topics)} | {checked} |"
+            f"| {title} | {escape_cell(source_label(row.get('source_type') or ''))} "
+            f"| {use_for} | {escape_cell(topics)} | {checked} |"
         )
     return "\n".join(lines) + "\n"
 
@@ -132,8 +154,8 @@ def build_markdown(records: list[dict]) -> str:
         parts.append("\n")
 
     parts.append(
-        "See also the [Resources overview](index.md) and "
-        "[Contributing](../contributing.md) to propose a new link.\n"
+        "See also [Find a source](access.md), the [Resources overview](index.md), "
+        "and [Contributing](../contributing.md) to propose a new link.\n"
     )
     return "".join(parts)
 

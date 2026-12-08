@@ -1,5 +1,6 @@
 id: fr-banque-france
 title: Banque de France
+use_for: "Open the Banque de France site for the central bank's own explainers and consumer information."
 url: https://www.banque-france.fr/en
 country: fr
 language: en

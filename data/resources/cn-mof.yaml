@@ -1,5 +1,6 @@
 id: cn-mof
 title: Ministry of Finance of China
+use_for: "Open the Ministry of Finance of China site for official ministry publications on public finance."
 url: https://www.mof.gov.cn/
 country: cn
 language: zh

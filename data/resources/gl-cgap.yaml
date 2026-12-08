@@ -1,5 +1,6 @@
 id: gl-cgap
 title: CGAP — Consultative Group to Assist the Poor
+use_for: "Open the CGAP site for multilateral research on financial inclusion for low-income households. It is not a national regulator."
 url: https://www.cgap.org/
 country: global
 language: en

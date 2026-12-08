@@ -1,5 +1,6 @@
 id: za-treasury
 title: National Treasury South Africa
+use_for: "Open the National Treasury of South Africa site for official treasury publications."
 url: https://www.treasury.gov.za/
 country: za
 language: en

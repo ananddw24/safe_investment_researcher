@@ -1,5 +1,6 @@
 id: in-india-post
 title: India Post
+use_for: "Open India Post to read the postal service's own pages on postal savings schemes."
 url: https://www.indiapost.gov.in/
 country: in
 language: en

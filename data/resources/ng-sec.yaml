@@ -1,5 +1,6 @@
 id: ng-sec
 title: Securities and Exchange Commission Nigeria
+use_for: "Open the Securities and Exchange Commission of Nigeria site to read the securities regulator."
 url: https://sec.gov.ng/
 country: ng
 language: en

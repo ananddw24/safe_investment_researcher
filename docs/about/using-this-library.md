@@ -2,7 +2,7 @@
 title: Using this library
 description: How independent readers navigate FinancialLibrary
 status: published
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-12-07"
 ---
 
 # Using this library
@@ -35,7 +35,10 @@ what you choose to read.
    similar), grouped by country.
 3. **[Resources](../resources/index.md)** — outbound links to regulators,
    treasuries, deposit insurers, and similar **official** sites, stored as
-   validated YAML and shown in the [resource catalog](../resources/catalog.md).
+   validated YAML. [Find a source](../resources/access.md) groups them by
+   question and by country. The [resource catalog](../resources/catalog.md)
+   is the same links in compact tables. Each record has a `use_for`
+   sentence saying what to open the official page to read.
 4. **[Pathways](../pathways/index.md)** — suggested reading orders; they never
    recommend a purchase or amount.
 

@@ -7,6 +7,7 @@
   "required": [
     "id",
     "title",
+    "use_for",
     "url",
     "country",
     "language",
@@ -25,6 +26,12 @@
       "type": "string",
       "minLength": 3,
       "maxLength": 200
+    },
+    "use_for": {
+      "type": "string",
+      "minLength": 40,
+      "maxLength": 280,
+      "description": "One sentence a reader can act on: what to open this official page to learn. Not a rate, limit, or product recommendation."
     },
     "url": {
       "type": "string",

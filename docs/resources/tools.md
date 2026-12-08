@@ -21,8 +21,10 @@ calculators only do arithmetic on numbers you type in.
 ## Explore the catalog
 
 Filter the library's curated official links by country, topic, and audience.
-If the interactive list does not load (for example with JavaScript off), the
-[static catalog](catalog.md) has the same records in plain tables.
+If the interactive list does not load (for example with JavaScript off),
+[Find a source](access.md) groups the same records by question and by
+country, and the [static catalog](catalog.md) lists them in country tables.
+The "What to open it for" column is the record's `use_for` sentence.
 
 <div class="fl-tools" data-fl-data-url="../../assets/data/library-data.json" markdown="0">
 
@@ -53,11 +55,11 @@ If the interactive list does not load (for example with JavaScript off), the
 <div id="fl-catalog" markdown="span">
 <table markdown="span">
 <thead markdown="0">
-<tr><th>Title</th><th>Country</th><th>Type</th><th>Topics</th><th>Audience</th><th>Checked</th></tr>
+<tr><th>Title</th><th>Country</th><th>Type</th><th>What to open it for</th><th>Topics</th><th>Audience</th><th>Checked</th></tr>
 </thead>
 <tbody id="fl-catalog-body" markdown="span">
 <tr markdown="span">
-<td colspan="6" markdown="1">The interactive list needs JavaScript. The [static catalog](catalog.md) lists the same records without it.</td>
+<td colspan="7" markdown="1">The interactive list needs JavaScript. The [static catalog](catalog.md) and [Find a source](access.md) list the same records without it.</td>
 </tr>
 </tbody>
 </table>

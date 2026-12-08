@@ -1,5 +1,6 @@
 id: in-nps-trust
 title: NPS Trust
+use_for: "Open the NPS Trust site to read the National Pension System trust's own pages."
 url: https://npstrust.org.in/
 country: in
 language: en

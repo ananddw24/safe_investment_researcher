@@ -1,5 +1,6 @@
 id: us-fdic-deposit-insurance
 title: FDIC — Deposit Insurance resources
+use_for: "Open the FDIC deposit insurance page to read how US deposit insurance is described. Confirm any limit on that site."
 url: https://www.fdic.gov/resources/deposit-insurance/
 country: us
 language: en

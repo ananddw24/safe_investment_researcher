@@ -1,5 +1,6 @@
 id: ng-pencom
 title: National Pension Commission (PenCom)
+use_for: "Open the PenCom site to read Nigeria's pension regulator in its own words."
 url: https://www.pencom.gov.ng/
 country: ng
 language: en

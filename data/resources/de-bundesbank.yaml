@@ -1,5 +1,6 @@
 id: de-bundesbank
 title: Deutsche Bundesbank
+use_for: "Open the Deutsche Bundesbank site for the central bank's own explainers and statistics."
 url: https://www.bundesbank.de/en
 country: de
 language: en

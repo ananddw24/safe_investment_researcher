@@ -30,7 +30,9 @@ as_of: "2026-10-24"
    and [Emergency savings](../guides/emergency-savings.md) — literacy, not a
    product pick.
 
-For curated link tables, use the [resource catalog](../resources/catalog.md).
+For curated link tables, use [Find a source](../resources/access.md) or the
+[resource catalog](../resources/catalog.md). Each link has a sentence on
+what to open that official page to read.
 
 ## Top 10 economies
 

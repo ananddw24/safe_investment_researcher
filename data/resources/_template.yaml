@@ -1,8 +1,10 @@
-# Copy to data/resources/<id>.yaml and fill required fields.
+# Copy to data/resources/<id>.yaml. The filename must be <id>.yaml.
+# Run: make validate && make catalog
 id: xx-example-resource
-title: Example resource title
+title: Example publisher name
+use_for: "Open the publisher's page to read their own explanation of the topic. Do not copy rates or limits into this sentence."
 url: https://example.gov/financial-education
-country: xx  # ISO 3166-1 alpha-2, or global / africa, etc.
+country: xx  # ISO 3166-1 alpha-2 lowercase, or global
 # region: optional
 language: en
 topics:
@@ -10,6 +12,6 @@ topics:
 audience:
   - general
 source_type: government-portal
-last_checked: "2026-10-17"
-# notes: optional
+last_checked: "2026-10-17"  # date you opened the page
+# notes: optional caveat, such as "aggregator — confirm the primary notice"
 # license_hint: optional

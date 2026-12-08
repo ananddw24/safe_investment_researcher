@@ -1,5 +1,6 @@
 id: jp-boj
 title: Bank of Japan
+use_for: "Open the Bank of Japan site for the central bank's own pages and statistics."
 url: https://www.boj.or.jp/en/
 country: jp
 language: en

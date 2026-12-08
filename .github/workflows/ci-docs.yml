@@ -6,6 +6,8 @@ on:
       - "docs/**"
       - "data/resources/**"
       - "scripts/generate_resources_catalog.py"
+      - "scripts/generate_access_index.py"
+      - "docs/resources/access.md"
       - "mkdocs.yml"
       - "requirements.txt"
       - "scripts/requirements-dev.txt"
@@ -17,6 +19,8 @@ on:
       - "docs/**"
       - "data/resources/**"
       - "scripts/generate_resources_catalog.py"
+      - "scripts/generate_access_index.py"
+      - "docs/resources/access.md"
       - "mkdocs.yml"
       - "requirements.txt"
       - "scripts/requirements-dev.txt"
@@ -47,6 +51,9 @@ jobs:
 
       - name: Check resource catalog is up to date
         run: python scripts/generate_resources_catalog.py --check
+
+      - name: Check find-a-source index is up to date
+        run: python scripts/generate_access_index.py --check
 
       - name: Build MkDocs (strict)
         run: mkdocs build --strict

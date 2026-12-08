@@ -88,6 +88,7 @@ def main() -> int:
             {
                 "id": data.get("id", path.stem),
                 "title": data.get("title"),
+                "use_for": data.get("use_for"),
                 "url": data.get("url"),
                 "country": data.get("country"),
                 "language": data.get("language"),

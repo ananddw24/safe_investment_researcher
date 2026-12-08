@@ -6,9 +6,12 @@ on:
       - "data/**"
       - "scripts/validate_data.py"
       - "scripts/check_ids.py"
+      - "scripts/check_collection.py"
       - "scripts/export_resources_json.py"
       - "scripts/generate_resources_catalog.py"
+      - "scripts/generate_access_index.py"
       - "docs/resources/catalog.md"
+      - "docs/resources/access.md"
       - "scripts/requirements-dev.txt"
       - ".github/workflows/ci-data.yml"
   pull_request:
@@ -16,9 +19,12 @@ on:
       - "data/**"
       - "scripts/validate_data.py"
       - "scripts/check_ids.py"
+      - "scripts/check_collection.py"
       - "scripts/export_resources_json.py"
       - "scripts/generate_resources_catalog.py"
+      - "scripts/generate_access_index.py"
       - "docs/resources/catalog.md"
+      - "docs/resources/access.md"
       - "scripts/requirements-dev.txt"
       - ".github/workflows/ci-data.yml"
 
@@ -48,8 +54,14 @@ jobs:
       - name: Check id uniqueness
         run: python scripts/check_ids.py
 
+      - name: Check collection contract
+        run: python scripts/check_collection.py
+
       - name: Export resources JSON
         run: python scripts/export_resources_json.py
 
       - name: Check resource catalog is up to date
         run: python scripts/generate_resources_catalog.py --check
+
+      - name: Check find-a-source index is up to date
+        run: python scripts/generate_access_index.py --check

@@ -1,5 +1,6 @@
 id: in-sebi-home
 title: Securities and Exchange Board of India
+use_for: "Open the SEBI site to read India's securities regulator in its own words."
 url: https://www.sebi.gov.in/
 country: in
 language: en

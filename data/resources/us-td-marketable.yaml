@@ -1,5 +1,6 @@
 id: us-td-marketable
 title: TreasuryDirect — Marketable securities
+use_for: "Open the TreasuryDirect marketable securities page to read bills, notes, and bonds as the Treasury describes them."
 url: https://www.treasurydirect.gov/marketable-securities/
 country: us
 language: en

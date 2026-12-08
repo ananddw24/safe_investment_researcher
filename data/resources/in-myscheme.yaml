@@ -1,5 +1,6 @@
 id: in-myscheme
 title: myScheme — government schemes discovery
+use_for: "Open myScheme to look up a government scheme's official listing, then confirm details on the primary ministry page."
 url: https://www.myscheme.gov.in/
 country: in
 language: en

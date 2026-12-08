@@ -1,5 +1,6 @@
 id: us-td-bonds
 title: TreasuryDirect — Savings bonds
+use_for: "Open the TreasuryDirect savings bonds page to read US savings bonds as the Treasury describes them."
 url: https://www.treasurydirect.gov/savings-bonds/
 country: us
 language: en

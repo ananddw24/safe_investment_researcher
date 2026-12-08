@@ -1,5 +1,6 @@
 id: in-dfs
 title: Department of Financial Services
+use_for: "Open the Department of Financial Services site for the ministry department that publishes small-savings scheme information."
 url: https://financialservices.gov.in/
 country: in
 language: en

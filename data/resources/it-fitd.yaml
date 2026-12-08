@@ -1,5 +1,6 @@
 id: it-fitd
-title: FITD
+title: "Fondo Interbancario di Tutela dei Depositi (FITD)"
+use_for: "Open the FITD site to read Italy's interbank deposit protection fund in its own words. Confirm any limit there."
 url: https://www.fitd.it/
 country: it
 language: it

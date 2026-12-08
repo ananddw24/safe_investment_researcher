@@ -15,6 +15,7 @@ validate_data = load_script("validate_data")
 VALID_RESOURCE = {
     "id": "us-test-resource",
     "title": "Test resource",
+    "use_for": "Open the example government page to read the publisher's own explanation of this topic.",
     "url": "https://example.gov/resource",
     "country": "US",
     "language": "en",
@@ -68,6 +69,12 @@ def test_unknown_field_rejected(tmp_path, validators):
     record = {**VALID_RESOURCE, "surprise_field": "x"}
     errors = validate_data.validate_file(write_record(tmp_path, "r.yaml", record), validators[0])
     assert errors and "surprise_field" in errors[0]
+
+
+def test_missing_use_for_rejected(tmp_path, validators):
+    record = {k: v for k, v in VALID_RESOURCE.items() if k != "use_for"}
+    errors = validate_data.validate_file(write_record(tmp_path, "r.yaml", record), validators[0])
+    assert errors and "use_for" in errors[0]
 
 
 def test_missing_provenance_rejected(tmp_path, validators):

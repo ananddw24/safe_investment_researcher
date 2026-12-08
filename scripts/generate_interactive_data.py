@@ -85,6 +85,7 @@ def main() -> int:
             {
                 "id": r["id"],
                 "title": r["title"],
+                "use_for": r.get("use_for") or "",
                 "url": r["url"],
                 "country": r["country"],
                 "country_name": country_name(r["country"]),

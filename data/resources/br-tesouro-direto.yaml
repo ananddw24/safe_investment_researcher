@@ -1,5 +1,6 @@
 id: br-tesouro-direto
 title: Tesouro Direto
+use_for: "Open Tesouro Direto to read the official retail channel for Brazilian government securities."
 url: https://www.tesourodireto.com.br/
 country: br
 language: pt

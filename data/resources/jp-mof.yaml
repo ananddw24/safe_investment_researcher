@@ -1,5 +1,6 @@
 id: jp-mof
 title: Ministry of Finance Japan
+use_for: "Open the Ministry of Finance of Japan site for official ministry publications, including government debt."
 url: https://www.mof.go.jp/english/
 country: jp
 language: en

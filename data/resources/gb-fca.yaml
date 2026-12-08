@@ -1,5 +1,6 @@
 id: gb-fca
 title: Financial Conduct Authority (UK)
+use_for: "Open the Financial Conduct Authority site to read the UK conduct regulator's own consumer pages."
 url: https://www.fca.org.uk/
 country: gb
 language: en

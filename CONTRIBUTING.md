@@ -6,8 +6,9 @@ Thank you for helping improve open financial literacy materials.
 
 - **Educational only.** Do not add personalized advice (“you should buy X”),
   product sales, account-opening funnels, or KYC/data collection.
-- **Cite sources.** New claims and resources need `source_type` and
-  `last_checked` (ISO date `YYYY-MM-DD`).
+- **Cite sources.** New claims and resources need `source_type`,
+  `use_for` (one sentence on what to open the page to read), and
+  `last_checked` (ISO date `YYYY-MM-DD`). The filename must match `id`.
 - **Prefer official sources.** Central banks, securities regulators, treasuries,
   ministries, government portals, NGOs, multilaterals, universities.
 - **Licenses.** Code/scripts/schemas/workflows = MIT. Educational prose and
@@ -25,7 +26,7 @@ preferred good-first-issue shape.
 2. Make a focused change (prefer small PRs).
 3. Run locally:
    - `make validate` (if you touched `data/`)
-   - `make catalog` (if you added or changed resource YAML)
+   - `make catalog` (if you added or changed resource YAML; rewrites the catalog and Find a source)
    - `mkdocs build --strict` or `make build` (if you touched docs)
    - `make lint` and `make test` (if you touched Python)
 4. Open a PR and complete the PR checklist template.

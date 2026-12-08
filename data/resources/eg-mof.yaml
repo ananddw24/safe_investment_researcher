@@ -1,5 +1,6 @@
 id: eg-mof
 title: Ministry of Finance Egypt
+use_for: "Open the Ministry of Finance of Egypt site for official ministry publications."
 url: https://www.mof.gov.eg/
 country: eg
 language: en

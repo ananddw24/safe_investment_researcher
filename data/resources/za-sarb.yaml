@@ -1,5 +1,6 @@
 id: za-sarb
 title: South African Reserve Bank
+use_for: "Open the South African Reserve Bank site for the central bank's own pages and statistics."
 url: https://www.resbank.co.za/
 country: za
 language: en
