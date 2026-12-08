@@ -1,5 +1,6 @@
 id: ke-treasury
 title: The National Treasury — Kenya
+use_for: "Open the National Treasury of Kenya site for official treasury publications."
 url: https://www.treasury.go.ke/
 country: ke
 language: en

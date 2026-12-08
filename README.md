@@ -41,7 +41,8 @@ the [New reader pathway](docs/pathways/new-reader.md), the
    [Code of Conduct](CODE_OF_CONDUCT.md).
 2. Prefer a small first change: add one resource YAML from
    [`data/resources/_template.yaml`](data/resources/_template.yaml).
-3. Run `make validate` (and `make catalog` if you changed resources) plus
+3. Run `make validate` (and `make catalog` if you changed resources; that
+   rewrites the catalog and the find-a-source index) plus
    `mkdocs build --strict` for docs.
 4. Open a pull request. Questions go to Issues via [SUPPORT.md](SUPPORT.md) —
    not for personal financial advice.
@@ -64,7 +65,7 @@ Or: `make serve` · build: `make build` · validate data: `make validate`
 | Guides | `docs/guides/` | Plain-language literacy explainers |
 | Training | `docs/training/` | 75-minute facilitator session plans |
 | Vehicles | `docs/vehicles/<iso>/` | Regulated savings/investment *types* by country |
-| Resources | `data/resources/` + [catalog](docs/resources/catalog.md) | Curated outbound links (YAML + generated tables) |
+| Resources | `data/resources/` + [find a source](docs/resources/access.md) + [catalog](docs/resources/catalog.md) | Curated outbound links, each with a `use_for` sentence |
 | Pathways | `docs/pathways/` | Ordered reading paths (no advice engine) |
 
 ## Knowledge base (for agents)

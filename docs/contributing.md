@@ -16,8 +16,9 @@ Thank you for helping improve open financial literacy materials.
 
 - **Educational only** — no personalized advice, product sales, account-opening
   funnels, or collecting user financial data.
-- **Cite sources** — new resources need `source_type` and `last_checked`
-  (`YYYY-MM-DD`).
+- **Cite sources** — new resources need `source_type`, `use_for`, and
+  `last_checked` (`YYYY-MM-DD`). The filename must match the record `id`.
+  See [How links are collected](resources/collection.md).
 - **Prefer official sources** — regulators, government portals, deposit insurers,
   multilaterals.
 - **Licenses** — code MIT; prose and curated metadata CC BY 4.0.

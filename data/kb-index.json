@@ -1,7 +1,7 @@
 {
   "kb": "FinancialLibrary",
   "kb_version": 1,
-  "generated_at": "2026-11-02T17:28:57+00:00",
+  "generated_at": "2026-12-08T03:59:19+00:00",
   "generator": "scripts/build_kb_index.py",
   "notes": "Educational only, not financial advice. Freshness buckets: fresh <= 90 days since verification, aging 91-180, stale > 180, unknown = no verification date. Source of truth is the YAML records; this index is a derived view.",
   "counts": {
@@ -53,6 +53,7 @@
     {
       "id": "br-bcb",
       "title": "Banco Central do Brasil",
+      "use_for": "Open the Banco Central do Brasil site to read the central bank's own pages on banking and the financial system.",
       "url": "https://www.bcb.gov.br/en",
       "country": "br",
       "language": "en",
@@ -67,13 +68,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/br-bcb.yaml"
     },
     {
       "id": "br-cvm",
-      "title": "CVM Brazil",
+      "title": "Comissão de Valores Mobiliários (CVM)",
+      "use_for": "Open the Comissão de Valores Mobiliários site to read Brazil's securities regulator in its own words.",
       "url": "https://www.gov.br/cvm/pt-br",
       "country": "br",
       "language": "pt",
@@ -86,13 +88,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/br-cvm.yaml"
     },
     {
       "id": "br-fgc",
-      "title": "FGC",
+      "title": "Fundo Garantidor de Créditos (FGC)",
+      "use_for": "Open the Fundo Garantidor de Créditos site to read how Brazil's deposit guarantee fund describes protection. Confirm any limit there.",
       "url": "https://www.fgc.org.br/",
       "country": "br",
       "language": "pt",
@@ -105,13 +108,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/br-fgc.yaml"
     },
     {
       "id": "br-tesouro-direto",
       "title": "Tesouro Direto",
+      "use_for": "Open Tesouro Direto to read the official retail channel for Brazilian government securities.",
       "url": "https://www.tesourodireto.com.br/",
       "country": "br",
       "language": "pt",
@@ -124,13 +128,14 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/br-tesouro-direto.yaml"
     },
     {
       "id": "ca-boc",
       "title": "Bank of Canada",
+      "use_for": "Open the Bank of Canada site for the central bank's own explainers, research, and statistics.",
       "url": "https://www.bankofcanada.ca/",
       "country": "ca",
       "language": "en",
@@ -143,13 +148,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ca-boc.yaml"
     },
     {
       "id": "ca-cdic",
       "title": "Canada Deposit Insurance Corporation",
+      "use_for": "Open the Canada Deposit Insurance Corporation site to read deposit insurance in the insurer's own words.",
       "url": "https://www.cdic.ca/",
       "country": "ca",
       "language": "en",
@@ -162,13 +168,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ca-cdic.yaml"
     },
     {
       "id": "ca-fcac",
       "title": "Financial Consumer Agency of Canada",
+      "use_for": "Open the Financial Consumer Agency of Canada site for public information on banking, borrowing, and consumer rights.",
       "url": "https://www.canada.ca/en/financial-consumer-agency.html",
       "country": "ca",
       "language": "en",
@@ -184,13 +191,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ca-fcac.yaml"
     },
     {
       "id": "ca-osfi",
-      "title": "OSFI",
+      "title": "Office of the Superintendent of Financial Institutions (OSFI)",
+      "use_for": "Open the Office of the Superintendent of Financial Institutions site to read Canada's federal prudential supervisor.",
       "url": "https://www.osfi-bsif.gc.ca/en",
       "country": "ca",
       "language": "en",
@@ -203,13 +211,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ca-osfi.yaml"
     },
     {
       "id": "cn-mof",
       "title": "Ministry of Finance of China",
+      "use_for": "Open the Ministry of Finance of China site for official ministry publications on public finance.",
       "url": "https://www.mof.gov.cn/",
       "country": "cn",
       "language": "zh",
@@ -222,13 +231,14 @@
       ],
       "source_type": "ministry",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/cn-mof.yaml"
     },
     {
       "id": "cn-nfra",
       "title": "National Financial Regulatory Administration (China)",
+      "use_for": "Open the National Financial Regulatory Administration site to read China's financial regulator in its own words.",
       "url": "https://www.nfra.gov.cn/",
       "country": "cn",
       "language": "zh",
@@ -241,13 +251,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/cn-nfra.yaml"
     },
     {
       "id": "cn-pboc",
       "title": "People’s Bank of China",
+      "use_for": "Open the People's Bank of China site for the central bank's own pages and publications.",
       "url": "https://www.pbc.gov.cn/",
       "country": "cn",
       "language": "zh",
@@ -262,13 +273,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/cn-pboc.yaml"
     },
     {
       "id": "de-bafin",
-      "title": "BaFin",
+      "title": "BaFin — German federal financial supervisory authority",
+      "use_for": "Open the BaFin site to read Germany's federal financial supervisor in its own words.",
       "url": "https://www.bafin.de/EN/",
       "country": "de",
       "language": "en",
@@ -282,13 +294,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/de-bafin.yaml"
     },
     {
       "id": "de-bundesbank",
       "title": "Deutsche Bundesbank",
+      "use_for": "Open the Deutsche Bundesbank site for the central bank's own explainers and statistics.",
       "url": "https://www.bundesbank.de/en",
       "country": "de",
       "language": "en",
@@ -301,13 +314,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/de-bundesbank.yaml"
     },
     {
       "id": "de-finanzagentur",
-      "title": "Finanzagentur",
+      "title": "Finanzagentur — German Finance Agency",
+      "use_for": "Open the Finanzagentur site to read the German finance agency's pages on federal securities.",
       "url": "https://www.deutsche-finanzagentur.de/en/",
       "country": "de",
       "language": "en",
@@ -320,13 +334,14 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/de-finanzagentur.yaml"
     },
     {
       "id": "eg-cbe",
       "title": "Central Bank of Egypt",
+      "use_for": "Open the Central Bank of Egypt site for the central bank's own pages on banking and payments.",
       "url": "https://www.cbe.org.eg/en/",
       "country": "eg",
       "language": "en",
@@ -341,13 +356,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/eg-cbe.yaml"
     },
     {
       "id": "eg-fra",
       "title": "Financial Regulatory Authority Egypt",
+      "use_for": "Open the Financial Regulatory Authority of Egypt site to read the non-bank financial regulator.",
       "url": "https://fra.gov.eg/en/",
       "country": "eg",
       "language": "en",
@@ -364,13 +380,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/eg-fra.yaml"
     },
     {
       "id": "eg-mof",
       "title": "Ministry of Finance Egypt",
+      "use_for": "Open the Ministry of Finance of Egypt site for official ministry publications.",
       "url": "https://www.mof.gov.eg/",
       "country": "eg",
       "language": "en",
@@ -384,13 +401,14 @@
       ],
       "source_type": "ministry",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/eg-mof.yaml"
     },
     {
       "id": "fr-amf",
-      "title": "AMF France",
+      "title": "Autorité des marchés financiers (AMF)",
+      "use_for": "Open the Autorité des marchés financiers site to read France's securities regulator in its own words.",
       "url": "https://www.amf-france.org/en",
       "country": "fr",
       "language": "en",
@@ -403,13 +421,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/fr-amf.yaml"
     },
     {
       "id": "fr-banque-france",
       "title": "Banque de France",
+      "use_for": "Open the Banque de France site for the central bank's own explainers and consumer information.",
       "url": "https://www.banque-france.fr/en",
       "country": "fr",
       "language": "en",
@@ -423,13 +442,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/fr-banque-france.yaml"
     },
     {
       "id": "fr-service-public",
       "title": "service-public.fr",
+      "use_for": "Open service-public.fr to read official French government explanations of public schemes and procedures.",
       "url": "https://www.service-public.fr/",
       "country": "fr",
       "language": "fr",
@@ -443,13 +463,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/fr-service-public.yaml"
     },
     {
       "id": "gb-fca",
       "title": "Financial Conduct Authority (UK)",
+      "use_for": "Open the Financial Conduct Authority site to read the UK conduct regulator's own consumer pages.",
       "url": "https://www.fca.org.uk/",
       "country": "gb",
       "language": "en",
@@ -464,13 +485,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gb-fca.yaml"
     },
     {
       "id": "gb-fscs",
       "title": "Financial Services Compensation Scheme",
+      "use_for": "Open the Financial Services Compensation Scheme site to read UK compensation cover in the scheme's own words.",
       "url": "https://www.fscs.org.uk/",
       "country": "gb",
       "language": "en",
@@ -483,13 +505,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gb-fscs.yaml"
     },
     {
       "id": "gb-nsandi",
-      "title": "NS&I",
+      "title": "NS&I — National Savings and Investments",
+      "use_for": "Open the NS&I site to read National Savings and Investments, the UK government savings provider.",
       "url": "https://www.nsandi.com/",
       "country": "gb",
       "language": "en",
@@ -501,13 +524,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gb-nsandi.yaml"
     },
     {
       "id": "gb-tpr",
       "title": "The Pensions Regulator (UK)",
+      "use_for": "Open The Pensions Regulator site for the UK workplace-pensions regulator's public materials.",
       "url": "https://www.thepensionsregulator.gov.uk/",
       "country": "gb",
       "language": "en",
@@ -519,13 +543,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gb-tpr.yaml"
     },
     {
       "id": "gh-bog",
       "title": "Bank of Ghana",
+      "use_for": "Open the Bank of Ghana site for the central bank's own pages on banking and payments.",
       "url": "https://www.bog.gov.gh/",
       "country": "gh",
       "language": "en",
@@ -542,13 +567,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gh-bog.yaml"
     },
     {
       "id": "gh-mofep",
       "title": "Ministry of Finance Ghana",
+      "use_for": "Open the Ministry of Finance of Ghana site for official ministry publications.",
       "url": "https://mofep.gov.gh/",
       "country": "gh",
       "language": "en",
@@ -562,13 +588,14 @@
       ],
       "source_type": "ministry",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gh-mofep.yaml"
     },
     {
       "id": "gh-sec",
       "title": "Securities and Exchange Commission Ghana",
+      "use_for": "Open the Securities and Exchange Commission of Ghana site to read the securities regulator.",
       "url": "https://sec.gov.gh/",
       "country": "gh",
       "language": "en",
@@ -581,13 +608,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gh-sec.yaml"
     },
     {
       "id": "gh-ssnit",
       "title": "Social Security and National Insurance Trust (SSNIT)",
+      "use_for": "Open the SSNIT site to read Ghana's social security institution in its own words.",
       "url": "https://www.ssnit.org.gh/",
       "country": "gh",
       "language": "en",
@@ -599,13 +627,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gh-ssnit.yaml"
     },
     {
       "id": "gl-cgap",
       "title": "CGAP — Consultative Group to Assist the Poor",
+      "use_for": "Open the CGAP site for multilateral research on financial inclusion for low-income households. It is not a national regulator.",
       "url": "https://www.cgap.org/",
       "country": "global",
       "language": "en",
@@ -620,13 +649,14 @@
       ],
       "source_type": "multilateral",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gl-cgap.yaml"
     },
     {
       "id": "gl-worldbank-findex",
       "title": "World Bank — Global Findex",
+      "use_for": "Open the World Bank Global Findex site for the survey of how adults use accounts, savings, and payments. It is not a product offer.",
       "url": "https://www.worldbank.org/en/publication/globalfindex",
       "country": "global",
       "language": "en",
@@ -641,13 +671,14 @@
       ],
       "source_type": "multilateral",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/gl-worldbank-findex.yaml"
     },
     {
       "id": "in-amfi",
       "title": "Association of Mutual Funds in India",
+      "use_for": "Open the Association of Mutual Funds in India site for the industry association's public materials. It is not the securities regulator.",
       "url": "https://www.amfiindia.com/",
       "country": "in",
       "language": "en",
@@ -659,13 +690,14 @@
       ],
       "source_type": "other-public",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-amfi.yaml"
     },
     {
       "id": "in-dfs",
       "title": "Department of Financial Services",
+      "use_for": "Open the Department of Financial Services site for the ministry department that publishes small-savings scheme information.",
       "url": "https://financialservices.gov.in/",
       "country": "in",
       "language": "en",
@@ -679,13 +711,14 @@
       ],
       "source_type": "ministry",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-dfs.yaml"
     },
     {
       "id": "in-dicgc",
       "title": "Deposit Insurance and Credit Guarantee Corporation",
+      "use_for": "Open the DICGC site to read India's deposit insurer in its own words. Confirm any limit on that site.",
       "url": "https://www.dicgc.org.in/",
       "country": "in",
       "language": "en",
@@ -699,13 +732,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-dicgc.yaml"
     },
     {
       "id": "in-incometax",
       "title": "Income Tax Department (India)",
+      "use_for": "Open the Income Tax Department site to verify how a tax rule is written. This is not tax advice.",
       "url": "https://www.incometax.gov.in/",
       "country": "in",
       "language": "en",
@@ -717,13 +751,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-incometax.yaml"
     },
     {
       "id": "in-india-post",
       "title": "India Post",
+      "use_for": "Open India Post to read the postal service's own pages on postal savings schemes.",
       "url": "https://www.indiapost.gov.in/",
       "country": "in",
       "language": "en",
@@ -738,13 +773,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-india-post.yaml"
     },
     {
       "id": "in-mospi",
       "title": "Ministry of Statistics and Programme Implementation",
+      "use_for": "Open the Ministry of Statistics site for India's official statistics, including consumer price publications.",
       "url": "https://www.mospi.gov.in/",
       "country": "in",
       "language": "en",
@@ -756,13 +792,14 @@
       ],
       "source_type": "ministry",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-mospi.yaml"
     },
     {
       "id": "in-myscheme",
       "title": "myScheme — government schemes discovery",
+      "use_for": "Open myScheme to look up a government scheme's official listing, then confirm details on the primary ministry page.",
       "url": "https://www.myscheme.gov.in/",
       "country": "in",
       "language": "en",
@@ -776,13 +813,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-myscheme.yaml"
     },
     {
       "id": "in-ncfe",
       "title": "National Centre for Financial Education (NCFE)",
+      "use_for": "Open the National Centre for Financial Education site for India's financial-education body.",
       "url": "https://ncfe.org.in/",
       "country": "in",
       "language": "en",
@@ -796,13 +834,14 @@
       ],
       "source_type": "ngo",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-ncfe.yaml"
     },
     {
       "id": "in-npci-upi",
       "title": "NPCI — UPI product overview",
+      "use_for": "Open the NPCI page to read how UPI is described by the payments organisation. It is not a recommendation to use a particular app.",
       "url": "https://www.npci.org.in/what-we-do/upi/product-overview",
       "country": "in",
       "language": "en",
@@ -816,13 +855,14 @@
       ],
       "source_type": "other-public",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-npci-upi.yaml"
     },
     {
       "id": "in-nps-trust",
       "title": "NPS Trust",
+      "use_for": "Open the NPS Trust site to read the National Pension System trust's own pages.",
       "url": "https://npstrust.org.in/",
       "country": "in",
       "language": "en",
@@ -834,13 +874,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-nps-trust.yaml"
     },
     {
       "id": "in-pfrda",
       "title": "Pension Fund Regulatory and Development Authority",
+      "use_for": "Open the PFRDA site to read India's pension regulator in its own words.",
       "url": "https://www.pfrda.org.in/",
       "country": "in",
       "language": "en",
@@ -853,13 +894,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-pfrda.yaml"
     },
     {
       "id": "in-rbi-financial-literacy",
       "title": "Reserve Bank of India — Financial Education",
+      "use_for": "Open the Reserve Bank of India's financial education pages for the central bank's own literacy materials.",
       "url": "https://www.rbi.org.in/FinancialEducation/",
       "country": "in",
       "language": "en",
@@ -873,13 +915,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-rbi-financial-literacy.yaml"
     },
     {
       "id": "in-sebi-home",
       "title": "Securities and Exchange Board of India",
+      "use_for": "Open the SEBI site to read India's securities regulator in its own words.",
       "url": "https://www.sebi.gov.in/",
       "country": "in",
       "language": "en",
@@ -892,13 +935,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-sebi-home.yaml"
     },
     {
       "id": "in-sebi-investor-portal",
       "title": "SEBI Investor Portal",
+      "use_for": "Open the SEBI investor portal for the regulator's pages aimed at investors.",
       "url": "https://investor.sebi.gov.in/",
       "country": "in",
       "language": "en",
@@ -912,13 +956,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/in-sebi-investor-portal.yaml"
     },
     {
       "id": "it-bancaditalia",
       "title": "Banca d'Italia",
+      "use_for": "Open the Banca d'Italia site for the central bank's own explainers and publications.",
       "url": "https://www.bancaditalia.it/homepage/index.html?com.dotmarketing.htmlpage.language=1",
       "country": "it",
       "language": "en",
@@ -931,13 +976,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/it-bancaditalia.yaml"
     },
     {
       "id": "it-consob",
-      "title": "Consob",
+      "title": "CONSOB — Italian securities regulator",
+      "use_for": "Open the CONSOB site to read Italy's securities regulator in its own words.",
       "url": "https://www.consob.it/web/consob-and-its-activities",
       "country": "it",
       "language": "en",
@@ -950,13 +996,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/it-consob.yaml"
     },
     {
       "id": "it-fitd",
-      "title": "FITD",
+      "title": "Fondo Interbancario di Tutela dei Depositi (FITD)",
+      "use_for": "Open the FITD site to read Italy's interbank deposit protection fund in its own words. Confirm any limit there.",
       "url": "https://www.fitd.it/",
       "country": "it",
       "language": "it",
@@ -969,13 +1016,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/it-fitd.yaml"
     },
     {
       "id": "jp-boj",
       "title": "Bank of Japan",
+      "use_for": "Open the Bank of Japan site for the central bank's own pages and statistics.",
       "url": "https://www.boj.or.jp/en/",
       "country": "jp",
       "language": "en",
@@ -988,13 +1036,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/jp-boj.yaml"
     },
     {
       "id": "jp-fsa",
       "title": "Financial Services Agency (Japan)",
+      "use_for": "Open the Financial Services Agency site to read Japan's financial regulator in its own words.",
       "url": "https://www.fsa.go.jp/en/",
       "country": "jp",
       "language": "en",
@@ -1008,13 +1057,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/jp-fsa.yaml"
     },
     {
       "id": "jp-mof",
       "title": "Ministry of Finance Japan",
+      "use_for": "Open the Ministry of Finance of Japan site for official ministry publications, including government debt.",
       "url": "https://www.mof.go.jp/english/",
       "country": "jp",
       "language": "en",
@@ -1027,13 +1077,14 @@
       ],
       "source_type": "ministry",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/jp-mof.yaml"
     },
     {
       "id": "ke-ca",
       "title": "Communications Authority of Kenya",
+      "use_for": "Open the Communications Authority of Kenya site for the communications regulator's public pages, including those beside mobile-money services.",
       "url": "https://www.ca.go.ke/",
       "country": "ke",
       "language": "en",
@@ -1046,13 +1097,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ke-ca.yaml"
     },
     {
       "id": "ke-cbk-education",
       "title": "Central Bank of Kenya — Financial education",
+      "use_for": "Open the Central Bank of Kenya financial education pages for the central bank's own literacy materials.",
       "url": "https://www.centralbank.go.ke/financial-education/",
       "country": "ke",
       "language": "en",
@@ -1067,13 +1119,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
-      "file": "data/resources/ke-cbk-financial-education.yaml"
+      "file": "data/resources/ke-cbk-education.yaml"
     },
     {
       "id": "ke-cbk-payments",
       "title": "Central Bank of Kenya — National payments system",
+      "use_for": "Open the Central Bank of Kenya payments pages to read how the national payments system is described.",
       "url": "https://www.centralbank.go.ke/national-payments-system/",
       "country": "ke",
       "language": "en",
@@ -1087,13 +1140,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ke-cbk-payments.yaml"
     },
     {
       "id": "ke-central-bank",
       "title": "Central Bank of Kenya",
+      "use_for": "Open the Central Bank of Kenya home site for the central bank's own pages.",
       "url": "https://www.centralbank.go.ke/",
       "country": "ke",
       "language": "en",
@@ -1108,13 +1162,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ke-central-bank.yaml"
     },
     {
       "id": "ke-kba",
       "title": "Kenya Bankers Association",
+      "use_for": "Open the Kenya Bankers Association site for the banking association's public materials. It is not the central bank.",
       "url": "https://www.kba.co.ke/",
       "country": "ke",
       "language": "en",
@@ -1127,13 +1182,14 @@
       ],
       "source_type": "other-public",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ke-kba.yaml"
     },
     {
       "id": "ke-nssf",
       "title": "National Social Security Fund (Kenya)",
+      "use_for": "Open the NSSF site to read Kenya's social security fund in its own words.",
       "url": "https://www.nssf.or.ke/",
       "country": "ke",
       "language": "en",
@@ -1145,13 +1201,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ke-nssf.yaml"
     },
     {
       "id": "ke-sasra",
       "title": "SASRA — Sacco Societies Regulatory Authority",
+      "use_for": "Open the SASRA site to read the regulator of deposit-taking saccos in Kenya.",
       "url": "https://www.sasra.go.ke/",
       "country": "ke",
       "language": "en",
@@ -1165,13 +1222,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ke-sasra.yaml"
     },
     {
       "id": "ke-treasury",
       "title": "The National Treasury — Kenya",
+      "use_for": "Open the National Treasury of Kenya site for official treasury publications.",
       "url": "https://www.treasury.go.ke/",
       "country": "ke",
       "language": "en",
@@ -1184,13 +1242,14 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ke-treasury.yaml"
     },
     {
       "id": "ng-cbn",
       "title": "Central Bank of Nigeria",
+      "use_for": "Open the Central Bank of Nigeria site for the central bank's own pages on banking and payments.",
       "url": "https://www.cbn.gov.ng/",
       "country": "ng",
       "language": "en",
@@ -1205,13 +1264,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ng-cbn.yaml"
     },
     {
       "id": "ng-dmo",
       "title": "Debt Management Office Nigeria",
+      "use_for": "Open the Debt Management Office of Nigeria site to read official pages on government debt.",
       "url": "https://www.dmo.gov.ng/",
       "country": "ng",
       "language": "en",
@@ -1225,13 +1285,14 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ng-dmo.yaml"
     },
     {
       "id": "ng-pencom",
       "title": "National Pension Commission (PenCom)",
+      "use_for": "Open the PenCom site to read Nigeria's pension regulator in its own words.",
       "url": "https://www.pencom.gov.ng/",
       "country": "ng",
       "language": "en",
@@ -1244,13 +1305,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ng-pencom.yaml"
     },
     {
       "id": "ng-sec",
       "title": "Securities and Exchange Commission Nigeria",
+      "use_for": "Open the Securities and Exchange Commission of Nigeria site to read the securities regulator.",
       "url": "https://sec.gov.ng/",
       "country": "ng",
       "language": "en",
@@ -1263,13 +1325,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/ng-sec.yaml"
     },
     {
       "id": "us-cfpb",
       "title": "Consumer Financial Protection Bureau",
+      "use_for": "Open the Consumer Financial Protection Bureau site for US consumer explainers on banking, credit, and debt.",
       "url": "https://www.consumerfinance.gov/",
       "country": "us",
       "language": "en",
@@ -1284,13 +1347,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-cfpb.yaml"
     },
     {
       "id": "us-cfpb-tools",
       "title": "CFPB — Consumer tools",
+      "use_for": "Open the CFPB consumer tools page for the bureau's own interactive explainers. Those tools belong to CFPB, not to this library.",
       "url": "https://www.consumerfinance.gov/consumer-tools/",
       "country": "us",
       "language": "en",
@@ -1306,13 +1370,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-cfpb-tools.yaml"
     },
     {
       "id": "us-dol",
       "title": "U.S. Department of Labor",
+      "use_for": "Open the US Department of Labor site for official pages on workplace benefits and retirement plans.",
       "url": "https://www.dol.gov/",
       "country": "us",
       "language": "en",
@@ -1325,13 +1390,14 @@
       ],
       "source_type": "ministry",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-dol.yaml"
     },
     {
       "id": "us-fdic-consumers",
       "title": "FDIC — Consumer resources",
+      "use_for": "Open the FDIC consumer resources page for the insurer's own explainers on bank accounts.",
       "url": "https://www.fdic.gov/resources/consumers/",
       "country": "us",
       "language": "en",
@@ -1345,13 +1411,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-fdic-consumers.yaml"
     },
     {
       "id": "us-fdic-deposit-insurance",
       "title": "FDIC — Deposit Insurance resources",
+      "use_for": "Open the FDIC deposit insurance page to read how US deposit insurance is described. Confirm any limit on that site.",
       "url": "https://www.fdic.gov/resources/deposit-insurance/",
       "country": "us",
       "language": "en",
@@ -1364,13 +1431,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-fdic-deposit-insurance.yaml"
     },
     {
       "id": "us-fed-consumers",
       "title": "Federal Reserve — Consumers and communities",
+      "use_for": "Open the Federal Reserve consumers and communities page for the central bank's public education materials.",
       "url": "https://www.federalreserve.gov/consumerscommunities.htm",
       "country": "us",
       "language": "en",
@@ -1383,13 +1451,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
-      "file": "data/resources/us-federal-reserve-consumers.yaml"
+      "file": "data/resources/us-fed-consumers.yaml"
     },
     {
       "id": "us-investor-gov",
       "title": "Investor.gov — Introduction to investing",
+      "use_for": "Open Investor.gov to read the SEC's introduction to investing, written for the public.",
       "url": "https://www.investor.gov/introduction-investing",
       "country": "us",
       "language": "en",
@@ -1403,13 +1472,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
-      "file": "data/resources/us-investor-gov-intro.yaml"
+      "file": "data/resources/us-investor-gov.yaml"
     },
     {
       "id": "us-irs-education",
       "title": "IRS — Education credits",
+      "use_for": "Open the IRS education credits page to read how education tax credits are described. This is not tax advice.",
       "url": "https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-llc",
       "country": "us",
       "language": "en",
@@ -1421,13 +1491,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
-      "file": "data/resources/us-irs-education-credits.yaml"
+      "file": "data/resources/us-irs-education.yaml"
     },
     {
       "id": "us-irs-retirement",
       "title": "IRS — Retirement plans",
+      "use_for": "Open the IRS retirement plans page to read how US retirement-plan tax rules are described. This is not tax advice.",
       "url": "https://www.irs.gov/retirement-plans",
       "country": "us",
       "language": "en",
@@ -1440,13 +1511,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-irs-retirement.yaml"
     },
     {
       "id": "us-irs-topic313",
       "title": "IRS Tax Topic 313 — Educational expenses / savings context",
+      "use_for": "Open IRS Tax Topic 313 to read the agency's page on educational expenses. This is not tax advice.",
       "url": "https://www.irs.gov/taxtopics/tc313",
       "country": "us",
       "language": "en",
@@ -1458,13 +1530,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
-      "file": "data/resources/us-irs-topic-313.yaml"
+      "file": "data/resources/us-irs-topic313.yaml"
     },
     {
       "id": "us-ncua-consumers",
       "title": "NCUA — Consumers",
+      "use_for": "Open the NCUA consumers page to read the credit-union supervisor's own materials, including share insurance.",
       "url": "https://www.ncua.gov/consumers",
       "country": "us",
       "language": "en",
@@ -1478,13 +1551,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-ncua-consumers.yaml"
     },
     {
       "id": "us-sec-investor",
       "title": "SEC — Investor resources",
+      "use_for": "Open the SEC investor resources page for the securities regulator's public investor materials.",
       "url": "https://www.sec.gov/investor",
       "country": "us",
       "language": "en",
@@ -1497,13 +1571,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-sec-investor.yaml"
     },
     {
       "id": "us-td-bonds",
       "title": "TreasuryDirect — Savings bonds",
+      "use_for": "Open the TreasuryDirect savings bonds page to read US savings bonds as the Treasury describes them.",
       "url": "https://www.treasurydirect.gov/savings-bonds/",
       "country": "us",
       "language": "en",
@@ -1515,13 +1590,14 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
-      "file": "data/resources/us-treasurydirect-savings-bonds.yaml"
+      "file": "data/resources/us-td-bonds.yaml"
     },
     {
       "id": "us-td-marketable",
       "title": "TreasuryDirect — Marketable securities",
+      "use_for": "Open the TreasuryDirect marketable securities page to read bills, notes, and bonds as the Treasury describes them.",
       "url": "https://www.treasurydirect.gov/marketable-securities/",
       "country": "us",
       "language": "en",
@@ -1534,13 +1610,14 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
-      "file": "data/resources/us-treasurydirect-marketable.yaml"
+      "file": "data/resources/us-td-marketable.yaml"
     },
     {
       "id": "us-treasurydirect",
       "title": "TreasuryDirect",
+      "use_for": "Open TreasuryDirect to read the US Treasury's retail site for government securities.",
       "url": "https://treasurydirect.gov/",
       "country": "us",
       "language": "en",
@@ -1553,13 +1630,14 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/us-treasurydirect.yaml"
     },
     {
       "id": "za-fsca",
       "title": "Financial Sector Conduct Authority (South Africa)",
+      "use_for": "Open the Financial Sector Conduct Authority site to read South Africa's conduct regulator.",
       "url": "https://www.fsca.co.za/",
       "country": "za",
       "language": "en",
@@ -1575,13 +1653,14 @@
       ],
       "source_type": "securities-regulator",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/za-fsca.yaml"
     },
     {
       "id": "za-sarb",
       "title": "South African Reserve Bank",
+      "use_for": "Open the South African Reserve Bank site for the central bank's own pages and statistics.",
       "url": "https://www.resbank.co.za/",
       "country": "za",
       "language": "en",
@@ -1596,13 +1675,14 @@
       ],
       "source_type": "central-bank",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/za-sarb.yaml"
     },
     {
       "id": "za-sars",
       "title": "South African Revenue Service",
+      "use_for": "Open the South African Revenue Service site to read how tax treatment of savings is written. This is not tax advice.",
       "url": "https://www.sars.gov.za/",
       "country": "za",
       "language": "en",
@@ -1616,13 +1696,14 @@
       ],
       "source_type": "government-portal",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/za-sars.yaml"
     },
     {
       "id": "za-treasury",
       "title": "National Treasury South Africa",
+      "use_for": "Open the National Treasury of South Africa site for official treasury publications.",
       "url": "https://www.treasury.gov.za/",
       "country": "za",
       "language": "en",
@@ -1635,7 +1716,7 @@
       ],
       "source_type": "treasury",
       "last_checked": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/resources/za-treasury.yaml"
     }
@@ -1654,7 +1735,7 @@
         "central-bank"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/in-bank-savings.yaml"
     },
@@ -1671,7 +1752,7 @@
         "central-bank"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/in-fd.yaml"
     },
@@ -1689,7 +1770,7 @@
         "government-portal"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/in-nps.yaml"
     },
@@ -1707,7 +1788,7 @@
         "government-portal"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/in-ppf.yaml"
     },
@@ -1724,7 +1805,7 @@
         "central-bank"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/in-rd.yaml"
     },
@@ -1742,7 +1823,7 @@
         "government-portal"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/in-ssy.yaml"
     },
@@ -1759,7 +1840,7 @@
         "central-bank"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/ke-mobile-money.yaml"
     },
@@ -1776,7 +1857,7 @@
         "government-portal"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/ke-saccos.yaml"
     },
@@ -1794,7 +1875,7 @@
         "government-portal"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/us-401k-ira.yaml"
     },
@@ -1812,7 +1893,7 @@
         "government-portal"
       ],
       "last_reviewed": "2026-10-17",
-      "age_days": 16,
+      "age_days": 52,
       "freshness": "fresh",
       "file": "data/vehicles/us-fdic-savings.yaml"
     }

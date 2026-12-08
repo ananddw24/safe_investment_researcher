@@ -1,5 +1,6 @@
 id: gb-fscs
 title: Financial Services Compensation Scheme
+use_for: "Open the Financial Services Compensation Scheme site to read UK compensation cover in the scheme's own words."
 url: https://www.fscs.org.uk/
 country: gb
 language: en

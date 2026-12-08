@@ -223,7 +223,9 @@ nav:
       - Woman-led household: pathways/woman-led-household.md
   - Resources:
       - resources/index.md
+      - Find a source: resources/access.md
       - Catalog: resources/catalog.md
+      - How links are collected: resources/collection.md
       - Explore & tools: resources/tools.md
   - Knowledge base: knowledge-base.md
   - Contributing: contributing.md

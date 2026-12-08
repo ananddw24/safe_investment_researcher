@@ -1,5 +1,6 @@
 id: in-incometax
 title: Income Tax Department (India)
+use_for: "Open the Income Tax Department site to verify how a tax rule is written. This is not tax advice."
 url: https://www.incometax.gov.in/
 country: in
 language: en

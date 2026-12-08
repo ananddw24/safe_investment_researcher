@@ -1,5 +1,6 @@
 id: gh-bog
 title: Bank of Ghana
+use_for: "Open the Bank of Ghana site for the central bank's own pages on banking and payments."
 url: https://www.bog.gov.gh/
 country: gh
 language: en

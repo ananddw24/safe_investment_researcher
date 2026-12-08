@@ -1,5 +1,6 @@
 id: br-cvm
-title: CVM Brazil
+title: "Comissão de Valores Mobiliários (CVM)"
+use_for: "Open the Comissão de Valores Mobiliários site to read Brazil's securities regulator in its own words."
 url: https://www.gov.br/cvm/pt-br
 country: br
 language: pt

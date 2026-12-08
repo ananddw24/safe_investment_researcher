@@ -2,7 +2,7 @@
 title: Resources
 description: Curated YAML resource database
 status: published
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-12-07"
 ---
 
 # Resources
@@ -18,14 +18,19 @@ pension authorities, and selected multilateral literacy portals.
 
 ## Browse (recommended)
 
-**[Resource catalog](catalog.md)** — human-readable tables grouped by country,
-generated from the YAML records. Each row shows the verification date
-(`last_checked`).
+**[Find a source](access.md)** — the same records, grouped by question and
+by country. Each row has a `use_for` sentence: what to open the official
+page to read. The page also lists collection gaps (topics with no link,
+source roles this library has not checked yet). It works without JavaScript.
 
-**[Explore and tools](tools.md)** — the same records, interactively:
-filter the catalog by country, topic, and audience; try an emergency-fund
-target calculator or the impact calendar calculator; and look up which
-countries have an official deposit-insurance source in the library.
+**[Resource catalog](catalog.md)** — compact tables grouped by country,
+generated from the YAML records. Each row shows the verification date
+(`last_checked`) and the same `use_for` sentence.
+
+**[Explore and tools](tools.md)** — filter the catalog by country, topic,
+and audience when JavaScript is available; try an emergency-fund target
+calculator or the impact calendar calculator; and look up which countries
+have an official deposit-insurance source in the library.
 
 ## Source data (for contributors)
 
@@ -36,9 +41,11 @@ against [`data/schemas/resource.schema.json`](https://github.com/ananddw24/safe_
 To add a link:
 
 1. Copy [`data/resources/_template.yaml`](https://github.com/ananddw24/safe_investment_researcher/blob/main/data/resources/_template.yaml).
-2. Fill required fields (`id`, `title`, `url`, `country`, `language`, `topics`,
-   `audience`, `source_type`, `last_checked`).
+2. Fill required fields (`id`, `title`, `use_for`, `url`, `country`,
+   `language`, `topics`, `audience`, `source_type`, `last_checked`).
+   The filename must match `id`. See [How links are collected](collection.md).
 3. Run `make validate` and `make catalog`, then open a pull request.
+   `make catalog` rewrites the catalog and Find a source.
 
 See [Contributing](../contributing.md).
 

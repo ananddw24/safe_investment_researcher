@@ -1,5 +1,6 @@
 id: jp-fsa
 title: Financial Services Agency (Japan)
+use_for: "Open the Financial Services Agency site to read Japan's financial regulator in its own words."
 url: https://www.fsa.go.jp/en/
 country: jp
 language: en

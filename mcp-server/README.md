@@ -18,8 +18,8 @@ savings/investment vehicle explainers.
 
 | Tool | What it does |
 | --- | --- |
-| `search_records` | Free-text search over titles, topics, audiences, categories and notes, with optional `country` / `topic` / `audience` / `kind` filters and a `limit`. |
-| `get_record` | One full record by id (e.g. `us-cfpb`, `in-ppf`), including `source_url`, `last_checked`, freshness, and vehicle notes. |
+| `search_records` | Free-text search over titles, topics, audiences, categories, `use_for` sentences, and notes, with optional `country` / `topic` / `audience` / `kind` filters and a `limit`. |
+| `get_record` | One full record by id (e.g. `us-cfpb`, `in-ppf`), including `source_url`, `use_for`, `last_checked`, freshness, and vehicle notes. |
 | `get_catalog` | Browse record summaries matching optional `country` / `topic` / `audience` / `kind` filters (no filters = whole catalog). |
 | `list_countries` | Countries covered, with resource/vehicle counts. |
 | `list_topics` | Topics, audiences, and vehicle categories with record counts. |

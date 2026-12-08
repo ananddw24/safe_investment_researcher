@@ -1,5 +1,6 @@
 id: za-sars
 title: South African Revenue Service
+use_for: "Open the South African Revenue Service site to read how tax treatment of savings is written. This is not tax advice."
 url: https://www.sars.gov.za/
 country: za
 language: en

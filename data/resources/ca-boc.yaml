@@ -1,5 +1,6 @@
 id: ca-boc
 title: Bank of Canada
+use_for: "Open the Bank of Canada site for the central bank's own explainers, research, and statistics."
 url: https://www.bankofcanada.ca/
 country: ca
 language: en

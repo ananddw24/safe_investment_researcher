@@ -1,5 +1,6 @@
 id: gh-sec
 title: Securities and Exchange Commission Ghana
+use_for: "Open the Securities and Exchange Commission of Ghana site to read the securities regulator."
 url: https://sec.gov.gh/
 country: gh
 language: en

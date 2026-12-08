@@ -1,5 +1,6 @@
 id: it-bancaditalia
 title: Banca d'Italia
+use_for: "Open the Banca d'Italia site for the central bank's own explainers and publications."
 url: https://www.bancaditalia.it/homepage/index.html?com.dotmarketing.htmlpage.language=1
 country: it
 language: en

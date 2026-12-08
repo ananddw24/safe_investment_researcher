@@ -1,5 +1,6 @@
 id: us-irs-retirement
 title: IRS — Retirement plans
+use_for: "Open the IRS retirement plans page to read how US retirement-plan tax rules are described. This is not tax advice."
 url: https://www.irs.gov/retirement-plans
 country: us
 language: en

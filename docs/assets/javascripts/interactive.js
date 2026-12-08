@@ -97,7 +97,7 @@
         if (audience && r.audience.indexOf(audience) === -1) return false;
         if (
           q &&
-          (r.title + " " + r.country_name + " " + r.topics.join(" "))
+          (r.title + " " + (r.use_for || "") + " " + r.country_name + " " + r.topics.join(" "))
             .toLowerCase()
             .indexOf(q) === -1
         )
@@ -116,6 +116,7 @@
         tr.appendChild(tdTitle);
         tr.appendChild(cell(r.country_name));
         tr.appendChild(cell(pretty(r.source_type)));
+        tr.appendChild(cell(r.use_for || ""));
         tr.appendChild(cell(r.topics.map(pretty).join(", ")));
         tr.appendChild(cell(r.audience.map(pretty).join(", ")));
         tr.appendChild(cell(r.last_checked));
@@ -124,7 +125,7 @@
       if (!rows.length) {
         var tr = document.createElement("tr");
         var td = document.createElement("td");
-        td.colSpan = 6;
+        td.colSpan = 7;
         td.textContent =
           "No records match these filters yet. Try widening them, or browse the full catalog.";
         tr.appendChild(td);

@@ -1,5 +1,6 @@
 id: us-treasurydirect
 title: TreasuryDirect
+use_for: "Open TreasuryDirect to read the US Treasury's retail site for government securities."
 url: https://treasurydirect.gov/
 country: us
 language: en

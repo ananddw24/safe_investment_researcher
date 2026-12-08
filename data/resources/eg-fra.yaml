@@ -1,5 +1,6 @@
 id: eg-fra
 title: Financial Regulatory Authority Egypt
+use_for: "Open the Financial Regulatory Authority of Egypt site to read the non-bank financial regulator."
 url: https://fra.gov.eg/en/
 country: eg
 language: en

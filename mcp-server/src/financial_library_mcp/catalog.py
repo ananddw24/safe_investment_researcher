@@ -138,6 +138,7 @@ class Library:
                 "id": data["id"],
                 "kind": "resource",
                 "title": data.get("title"),
+                "use_for": data.get("use_for"),
                 "source_url": data.get("url"),
                 "country": data.get("country"),
                 "region": data.get("region"),
@@ -192,6 +193,7 @@ class Library:
             "id": record["id"],
             "kind": record["kind"],
             "title": record["title"],
+            "use_for": record.get("use_for"),
             "country": record["country"],
             "source_url": record["source_url"],
             "topics": record.get("topics") or ([record["category"]] if record.get("category") else []),
@@ -241,7 +243,8 @@ class Library:
                     str(record.get(k) or "") for k in ("country", "source_type", "category", "language", "liquidity")
                 ).lower(),
                 "notes": " ".join(
-                    str(record.get(k) or "") for k in ("notes", "suitability_notes", "risk_notes", "literacy_angle")
+                    str(record.get(k) or "")
+                    for k in ("notes", "use_for", "suitability_notes", "risk_notes", "literacy_angle")
                 ).lower(),
             }
             score = 0

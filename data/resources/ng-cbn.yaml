@@ -1,5 +1,6 @@
 id: ng-cbn
 title: Central Bank of Nigeria
+use_for: "Open the Central Bank of Nigeria site for the central bank's own pages on banking and payments."
 url: https://www.cbn.gov.ng/
 country: ng
 language: en

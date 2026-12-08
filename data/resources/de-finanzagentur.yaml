@@ -1,5 +1,6 @@
 id: de-finanzagentur
-title: Finanzagentur
+title: "Finanzagentur — German Finance Agency"
+use_for: "Open the Finanzagentur site to read the German finance agency's pages on federal securities."
 url: https://www.deutsche-finanzagentur.de/en/
 country: de
 language: en

@@ -1,5 +1,6 @@
 id: us-ncua-consumers
 title: NCUA — Consumers
+use_for: "Open the NCUA consumers page to read the credit-union supervisor's own materials, including share insurance."
 url: https://www.ncua.gov/consumers
 country: us
 language: en

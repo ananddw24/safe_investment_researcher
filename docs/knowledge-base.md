@@ -19,6 +19,8 @@ to cite it.
 | Schemas | `data/schemas/*.schema.json` | The contract every record must satisfy (JSON Schema, draft 2020-12). |
 | Prose | `docs/guides/`, `docs/vehicles/<iso>/`, `docs/pathways/` | Human-readable explainers and per-country vehicle pages. |
 | Resource catalog | `docs/resources/catalog.md` | Generated tables of all resource links by country (for human readers). |
+| Find a source | `docs/resources/access.md` | Generated index of the same links by question, country, and audience, plus collection gaps. |
+| Collection rules | `docs/resources/collection.md` | Intake contract: `use_for`, filename = id, https, no recommendation language. |
 
 The YAML records are the source of truth. The index and the website are
 derived views.
@@ -55,6 +57,9 @@ Markdown/JSON reports (`--md-out`, `--json-out`).
 
 - Cite the record's official URL as the authority; cite the record `id`
   (e.g. `in-ppf`, `gb-fca`) when referencing the base itself.
+- When you point a reader at a resource, use its `use_for` sentence as
+  the reason to open the page. Do not treat that sentence as a
+  recommendation or as a figure.
 - Prefer records whose `source_type` is a regulator, government, or deposit
   insurer over secondary sources.
 - Carry the verification date with the fact: "as checked on
@@ -65,6 +70,8 @@ Markdown/JSON reports (`--md-out`, `--json-out`).
 - Prose vehicle pages cover 15 countries; machine-readable vehicle YAML
   currently covers a subset (India, Kenya, United States). The index reports
   both counts per country so consumers can see the gap instead of guessing.
+  [Find a source](resources/access.md#collection-gaps) prints the same gap,
+  plus topics that have no curated link and source-role counts per country.
 - Resource records favor official sources in English; local-language depth
   varies by country.
 

@@ -30,6 +30,12 @@
   outline-offset: 0.15rem;
 }
 
+/* Catalog and find-a-source tables: keep the use-for sentence readable. */
+.md-typeset table:not([class]) td {
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
 /* Small screens: tighten tables so more columns fit before scrolling.
  * The catalog's "Checked" column is the trust signal; keep it reachable. */
 @media screen and (max-width: 44.9375em) {

@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Find a source** ([docs/resources/access.md](docs/resources/access.md)):
+  a generated, JavaScript-free index of every curated official link by
+  question, country, and tagged audience. Each row shows the record's
+  `use_for` sentence. A collection-gaps table counts source roles per
+  country and names topics that still have no link.
+- **Collection contract** (`scripts/check_collection.py`,
+  [docs/resources/collection.md](docs/resources/collection.md)): filename
+  must match `id`, the id prefix must match the country, URLs must be
+  unique `https` links, and titles / `use_for` sentences must not
+  recommend a product. `make validate` runs the check.
 - **Impact calendar calculator** on [Explore and tools](docs/resources/tools.md):
   a small regular amount laid onto real calendar months, with preset
   rhythms, a plain-English summary, a cumulative chart, year bars, and
@@ -19,6 +29,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Resource records** now require `use_for`: one sentence saying what
+  to open the official page to read. No rates, limits, or product
+  suggestions. Acronym-only titles are spelled out, and seven resource
+  filenames now match their ids.
+- The resource catalog, the Explore page, the knowledge-base index, and
+  the read-only MCP server all carry `use_for` so a reader or an agent
+  can say why a link is there.
 - **Site navigation and homepage (Wave 1 UX foundation):** top-level
   sections are now tabs, with breadcrumbs and an integrated table of
   contents; every page gains view / edit-on-GitHub actions and

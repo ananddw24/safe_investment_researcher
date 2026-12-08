@@ -1,5 +1,6 @@
 id: us-dol
 title: U.S. Department of Labor
+use_for: "Open the US Department of Labor site for official pages on workplace benefits and retirement plans."
 url: https://www.dol.gov/
 country: us
 language: en

@@ -1,5 +1,6 @@
 id: in-mospi
 title: Ministry of Statistics and Programme Implementation
+use_for: "Open the Ministry of Statistics site for India's official statistics, including consumer price publications."
 url: https://www.mospi.gov.in/
 country: in
 language: en

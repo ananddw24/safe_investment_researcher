@@ -1,5 +1,6 @@
 id: br-bcb
 title: Banco Central do Brasil
+use_for: "Open the Banco Central do Brasil site to read the central bank's own pages on banking and the financial system."
 url: https://www.bcb.gov.br/en
 country: br
 language: en

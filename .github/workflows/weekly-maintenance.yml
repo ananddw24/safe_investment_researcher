@@ -31,12 +31,15 @@ jobs:
         run: |
           python scripts/validate_data.py
           python scripts/check_ids.py
+          python scripts/check_collection.py
 
       - name: Rebuild knowledge-base index
         run: python scripts/build_kb_index.py
 
-      - name: Regenerate resource catalog
-        run: python scripts/generate_resources_catalog.py
+      - name: Regenerate resource catalog and find-a-source index
+        run: |
+          python scripts/generate_resources_catalog.py
+          python scripts/generate_access_index.py
 
       - name: Staleness report
         id: stale
@@ -54,7 +57,7 @@ jobs:
             const branch = `chore/weekly-maintenance-${stamp}`;
             execSync('git config user.name "github-actions[bot]"');
             execSync('git config user.email "41898282+github-actions[bot]@users.noreply.github.com"');
-            execSync('git add data/kb-index.json docs/resources/catalog.md');
+            execSync('git add data/kb-index.json docs/resources/catalog.md docs/resources/access.md');
             try {
               execSync('git diff --cached --quiet');
               core.info('No catalog/index changes to propose');
@@ -68,7 +71,7 @@ jobs:
                 title: `chore: weekly KB/catalog refresh ${stamp}`,
                 head: branch,
                 base: 'main',
-                body: 'Automated refresh of `data/kb-index.json` and `docs/resources/catalog.md`. Does not push to main.',
+                body: 'Automated refresh of `data/kb-index.json`, `docs/resources/catalog.md`, and `docs/resources/access.md`. Does not push to main.',
               });
             }
 

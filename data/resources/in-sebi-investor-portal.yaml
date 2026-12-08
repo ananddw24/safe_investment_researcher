@@ -1,5 +1,6 @@
 id: in-sebi-investor-portal
 title: SEBI Investor Portal
+use_for: "Open the SEBI investor portal for the regulator's pages aimed at investors."
 url: https://investor.sebi.gov.in/
 country: in
 language: en

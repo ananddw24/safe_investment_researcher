@@ -1,5 +1,6 @@
 id: gh-mofep
 title: Ministry of Finance Ghana
+use_for: "Open the Ministry of Finance of Ghana site for official ministry publications."
 url: https://mofep.gov.gh/
 country: gh
 language: en

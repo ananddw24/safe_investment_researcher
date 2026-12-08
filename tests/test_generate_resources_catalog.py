@@ -19,11 +19,14 @@ def test_build_markdown_includes_country_anchor_and_table():
             "country": "in",
             "source_type": "ministry",
             "topics": ["regulation"],
+            "use_for": "Open the Department of Financial Services site for official scheme information.",
             "last_checked": "2026-10-17",
         }
     ]
     md = catalog.build_markdown(records)
     assert '<h2 id="in">India (`in`)</h2>' in md
     assert "Department of Financial Services" in md
+    assert "Ministry" in md
+    assert "official scheme information" in md
     assert "2026-10-17" in md
     assert "generated" in md.lower()
